@@ -1,28 +1,28 @@
 class AperionShield < Formula
   desc "Local MCP guardrail for AI coding agents (Cursor, Claude Code, ...)"
   homepage "https://github.com/AperionAI/shield"
-  version "1.27.4"
+  version "1.27.5"
   license "Elastic-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.4/aperion-shield-shield-v1.27.4-aarch64-apple-darwin.tar.gz"
-      sha256 "240c062d0de14bc7ef1b297e54be0f0e0aea1475950542c3960a31d59690405b"
+      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.5/aperion-shield-shield-v1.27.5-aarch64-apple-darwin.tar.gz"
+      sha256 "8b6b33282a99988a343a81c9463a930cc1ab8d2b9875a782134f48733b4ad75c"
     end
     on_intel do
-      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.4/aperion-shield-shield-v1.27.4-x86_64-apple-darwin.tar.gz"
-      sha256 "4b612e83f430a9404e50b392ef9411e57050657fce696c77a37f43c7ba4c62e6"
+      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.5/aperion-shield-shield-v1.27.5-x86_64-apple-darwin.tar.gz"
+      sha256 "c562a8c653b1cdb5a208169b7fa64553076ea9547131e2b3a32f20cb815604a3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.4/aperion-shield-shield-v1.27.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "89d70b0a82b5779a0495d6a9a0d9f4e0eb4833b2896c543b0b394ed1bf0dc2fe"
+      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.5/aperion-shield-shield-v1.27.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1cc039556a1b17979c9a88040c20d1bf5ba8b1d4a840a2609473dc3efd44e494"
     end
     on_intel do
-      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.4/aperion-shield-shield-v1.27.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5185386ab6de7fe901672e2ff4183d6e430f87a3133e3cec0e226ede0b378173"
+      url "https://github.com/AperionAI/shield/releases/download/shield-v1.27.5/aperion-shield-shield-v1.27.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c27ffe15ad22bb1f90619bf8e550aaa5e444c04b0932ef437cdc8696b00a3783"
     end
   end
 
